@@ -53,4 +53,4 @@
 ### Register Number: 26016704
 
 ## RESULT: 
-### Thus the simulation on the Postprocessing in additive manufacturing is completed.
+### Thus, The Simulation on the Postprocessing in additive manufacturing is completed.
